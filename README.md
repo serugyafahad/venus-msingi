@@ -10,7 +10,7 @@ Its first commercial application is **Msingi Energy**, focused on energy and inf
 
 ## Start here
 
-1. [Founding blueprint](docs/FOUNDING_BLUEPRINT.md) — the readable project charter, vision, scope, principles and governance.
+1. [Founding blueprint](docs/FOUNDING_BLUEPRINT.md) — vision, scope, principles and governance.
 2. [Product specification](docs/PRODUCT_SPECIFICATION.md) — functional and non-functional requirements.
 3. [Architecture](docs/ARCHITECTURE.md) — system boundaries, technology choices, data model and offline-first design.
 4. [Repository structure](docs/REPOSITORY_STRUCTURE.md) — folder responsibilities and module boundaries.
@@ -18,13 +18,13 @@ Its first commercial application is **Msingi Energy**, focused on energy and inf
 6. [Roadmap](docs/ROADMAP.md) — milestones, release gates and first implementation plan.
 7. [Validation strategy](docs/VALIDATION.md) — software, engineering, security and pilot validation.
 8. [Risk register](docs/RISK_REGISTER.md) — known project and technical risks.
-9. [Architecture decisions](docs/ADR/0001-modular-monolith.md) — initial recorded architectural decision.
+9. [Architecture decisions](docs/ADR/0001-modular-monolith.md) — initial recorded architectural decisions.
 
 ## Product family
 
 | Product | Purpose | Status |
 |---|---|---|
-| Msingi Core | Shared identity, asset, relationship, event, measurement, sync and workflow foundation | Planned first |
+| Msingi Core | Shared identity, asset, relationship, event, measurement, sync and workflow foundation | First priority |
 | Msingi Energy | Energy monitoring, analysis and simulation | Initial application |
 | Msingi Water | Water infrastructure intelligence | Future direction |
 | Msingi Agriculture | Agricultural and environmental intelligence | Future direction |
@@ -52,15 +52,15 @@ The initial strategy is a shared TypeScript user experience, packaged for deskto
 - Work is delivered in small, reviewable changes.
 - Requirements have IDs and acceptance criteria.
 - Every important architectural decision is recorded in `docs/ADR/`.
-- Tests are required for new behaviour and bug fixes.
+- Tests are required for new functionality and bug fixes.
 - Preserve existing working functionality; avoid unrelated rewrites.
 - Keep secrets, credentials, customer data and private keys out of Git.
 - Distinguish **planned**, **implemented**, **tested**, **verified** and **production-ready** functionality.
-- Safety-critical control remains under validated engineering safeguards and authorised human control.
+- Safety-critical control remains under validated engineering rules and authorized human control.
 
 ## Repository map
 
-See [Repository Structure](docs/REPOSITORY_STRUCTURE.md) for the complete intended layout. Directories will be added as their modules are implemented; empty placeholder trees are not treated as completed work.
+See [Repository Structure](docs/REPOSITORY_STRUCTURE.md). The folder scaffold is present with `.gitkeep` markers; these markers reserve planned module locations and do not mean those modules have been implemented.
 
 ## License and ownership
 
