@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+.pnpm-store/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+
+# Desktop / Android
+src-tauri/target/
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+logs/
+*.log
+
+# Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
