@@ -50,7 +50,7 @@ venus-msingi/
     ├── setup/ development/ database/ release/
 ```
 
-This is an intended map, not a demand to create empty directories. Add folders when real modules are implemented.
+The top-level module directories and planned subdirectories are currently present as a scaffold using `.gitkeep` marker files. These markers reserve locations only; they are not implementations. Replace each marker with real code, tests and local documentation as its milestone begins.
 
 ## Responsibilities
 - apps: user-facing applications and packaging only.
