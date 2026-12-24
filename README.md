@@ -69,3 +69,7 @@ This repository is the source of truth for the Venus Msingi project. A commercia
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and [Development Workflow](docs/DEVELOPMENT_WORKFLOW.md) before submitting changes.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for vulnerability reporting and sensitive-data handling.
